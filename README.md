@@ -1,5 +1,7 @@
 # Every Program MCP server
 
+[![Every Program MCP connector](https://glama.ai/mcp/connectors/com.everyprogram/every-program/badges/score.svg)](https://glama.ai/mcp/connectors/com.everyprogram/every-program)
+
 [Every Program](https://everyprogram.com) is a database of study programmes: universities, business schools, language
 courses, schools and summer camps. Every fee, deadline and requirement has an official source and a check date. A
 missing value is an explicit state such as `unknown`, never a 0 or an empty string.
