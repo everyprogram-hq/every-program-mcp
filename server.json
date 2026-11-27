@@ -3,8 +3,12 @@
   "name": "com.everyprogram/every-program",
   "title": "Every Program",
   "description": "Study programmes worldwide: fees, deadlines and requirements, each with an official source and date.",
+  "repository": {
+    "url": "https://github.com/everyprogram-hq/every-program-mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://everyprogram.com/en/developers",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
