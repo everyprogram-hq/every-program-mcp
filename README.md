@@ -46,6 +46,7 @@ Signing in with an Every Program account is optional and free. It gives you your
 | `get_institution` | One institution: type, location, accreditations, housing, scholarships and its programmes. |
 | `find_institutions` | Find institutions by name, country, type or sector. |
 | `list_deadlines` | Upcoming application deadlines, soonest first, for the same filters as `search_programs`. |
+| `list_changes` | Changes on institution websites that we confirmed, newest first: fees, deadlines, start dates, language |
 | `get_source` | The full record behind one value: the source page, the quote and the date we checked it. |
 | `list_filters` | Countries, levels, fields, languages and test ids we hold, with the number of programmes for each. |
 
